@@ -1,0 +1,48 @@
+{
+  "name": "trpg-bg-generator",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tsc": "tsc --noEmit",
+    "lint": "run-p lint:*",
+    "lint:biome": "biome check .",
+    "fix": "run-p fix:*",
+    "fix:biome": "biome check --write .",
+    "fix:prettier": "prettier --write \"**/*.{md,html}\""
+  },
+  "dependencies": {
+    "@google/genai": "1.31.0",
+    "@radix-ui/react-dialog": "1.1.15",
+    "@radix-ui/react-label": "2.1.8",
+    "@radix-ui/react-select": "2.2.6",
+    "@radix-ui/react-separator": "1.1.8",
+    "@radix-ui/react-slot": "1.2.4",
+    "@tailwindcss/vite": "4.1.17",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "0.555.0",
+    "react": "19.2.1",
+    "react-dom": "19.2.1",
+    "tailwind-merge": "3.4.0",
+    "tailwindcss": "4.1.17"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.8",
+    "@types/node": "22.19.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react-swc": "4.2.2",
+    "npm-run-all2": "8.0.4",
+    "prettier": "3.7.4",
+    "typescript": "5.9.3",
+    "vite": "7.2.6",
+    "vite-tsconfig-paths": "5.1.4"
+  },
+  "volta": {
+    "node": "22.21.1"
+  }
+}
